@@ -1,0 +1,133 @@
+{
+  "conferences": {
+    "ncaa_fbs": [
+      {
+        "id": "sec",
+        "name": "Southeastern Conference",
+        "division": "FBS",
+        "teams": 16,
+        "regions": ["East", "West"],
+        "founded": 1933,
+        "headquartersCity": "Birmingham, AL"
+      },
+      {
+        "id": "big_ten",
+        "name": "Big Ten Conference",
+        "division": "FBS",
+        "teams": 14,
+        "regions": ["East", "West"],
+        "founded": 1896,
+        "headquartersCity": "Rosemont, IL"
+      },
+      {
+        "id": "acc",
+        "name": "Atlantic Coast Conference",
+        "division": "FBS",
+        "teams": 15,
+        "regions": ["Atlantic", "Coastal"],
+        "founded": 1953,
+        "headquartersCity": "Greensboro, NC"
+      },
+      {
+        "id": "big_12",
+        "name": "Big 12 Conference",
+        "division": "FBS",
+        "teams": 12,
+        "regions": ["Central"],
+        "founded": 1996,
+        "headquartersCity": "Irving, TX"
+      },
+      {
+        "id": "pac_12",
+        "name": "Pac-12 Conference",
+        "division": "FBS",
+        "teams": 12,
+        "regions": ["North", "South"],
+        "founded": 1915,
+        "headquartersCity": "Walnut Creek, CA"
+      }
+    ],
+    "ncaa_fcs": [
+      {
+        "id": "caa",
+        "name": "Colonial Athletic Association",
+        "division": "FCS",
+        "teams": 12,
+        "founded": 1985,
+        "headquartersCity": "Richmond, VA"
+      },
+      {
+        "id": "mvfc",
+        "name": "Missouri Valley Football Conference",
+        "division": "FCS",
+        "teams": 13,
+        "founded": 1985,
+        "headquartersCity": "St. Louis, MO"
+      }
+    ],
+    "ncaa_d2": [
+      {
+        "id": "lsc",
+        "name": "Lone Star Conference",
+        "division": "Division II",
+        "teams": 16,
+        "founded": 1975,
+        "headquartersCity": "Denton, TX"
+      },
+      {
+        "id": "rmac",
+        "name": "Rocky Mountain Athletic Conference",
+        "division": "Division II",
+        "teams": 16,
+        "founded": 1978,
+        "headquartersCity": "Denver, CO"
+      }
+    ],
+    "ncaa_d3": [
+      {
+        "id": "oac",
+        "name": "Ohio Athletic Conference",
+        "division": "Division III",
+        "teams": 14,
+        "founded": 1902,
+        "headquartersCity": "Columbus, OH"
+      },
+      {
+        "id": "liberty",
+        "name": "Liberty League",
+        "division": "Division III",
+        "teams": 11,
+        "founded": 1993,
+        "headquartersCity": "Hamilton, NY"
+      }
+    ],
+    "njcaa": [
+      {
+        "id": "iccac",
+        "name": "Iowa Community College Athletic Association",
+        "division": "NJCAA",
+        "teams": 18,
+        "founded": 1975,
+        "headquartersCity": "Des Moines, IA"
+      },
+      {
+        "id": "wjcac",
+        "name": "Western Junior College Athletic Conference",
+        "division": "NJCAA",
+        "teams": 14,
+        "founded": 1988,
+        "headquartersCity": "Denver, CO"
+      }
+    ],
+    "cccaa": [
+      {
+        "id": "cccaa_main",
+        "name": "California Community College Athletic Association",
+        "division": "CCCAA",
+        "teams": 89,
+        "founded": 1951,
+        "headquartersCity": "Sacramento, CA"
+      }
+    ]
+  }
+}
