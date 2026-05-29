@@ -1,0 +1,1421 @@
+{
+  "college": {
+    "football": {
+      "ncaa": {
+        "fbs": [
+          {
+            "id": "ncaa_fbs_001",
+            "name": "Alabama Crimson Tide",
+            "school": "University of Alabama",
+            "division": "FBS",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1892,
+            "colors": ["Crimson", "White"],
+            "logo": "alabama.png"
+          },
+          {
+            "id": "ncaa_fbs_002",
+            "name": "Ohio State Buckeyes",
+            "school": "Ohio State University",
+            "division": "FBS",
+            "conference": "Big Ten",
+            "region": "Midwest",
+            "founded": 1890,
+            "colors": ["Scarlet", "Gray"],
+            "logo": "osu.png"
+          },
+          {
+            "id": "ncaa_fbs_003",
+            "name": "Clemson Tigers",
+            "school": "Clemson University",
+            "division": "FBS",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1896,
+            "colors": ["Purple", "Orange"],
+            "logo": "clemson.png"
+          },
+          {
+            "id": "ncaa_fbs_004",
+            "name": "LSU Tigers",
+            "school": "Louisiana State University",
+            "division": "FBS",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1893,
+            "colors": ["Purple", "Gold"],
+            "logo": "lsu.png"
+          },
+          {
+            "id": "ncaa_fbs_005",
+            "name": "Texas Longhorns",
+            "school": "University of Texas",
+            "division": "FBS",
+            "conference": "Big 12",
+            "region": "South",
+            "founded": 1893,
+            "colors": ["Burnt Orange", "White"],
+            "logo": "texas.png"
+          },
+          {
+            "id": "ncaa_fbs_006",
+            "name": "Oklahoma Sooners",
+            "school": "University of Oklahoma",
+            "division": "FBS",
+            "conference": "Big 12",
+            "region": "South",
+            "founded": 1895,
+            "colors": ["Crimson", "Cream"],
+            "logo": "oklahoma.png"
+          },
+          {
+            "id": "ncaa_fbs_007",
+            "name": "USC Trojans",
+            "school": "University of Southern California",
+            "division": "FBS",
+            "conference": "Pac-12",
+            "region": "West",
+            "founded": 1888,
+            "colors": ["Cardinal", "Gold"],
+            "logo": "usc.png"
+          },
+          {
+            "id": "ncaa_fbs_008",
+            "name": "Florida Gators",
+            "school": "University of Florida",
+            "division": "FBS",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1906,
+            "colors": ["Orange", "Blue"],
+            "logo": "florida.png"
+          },
+          {
+            "id": "ncaa_fbs_009",
+            "name": "Georgia Bulldogs",
+            "school": "University of Georgia",
+            "division": "FBS",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1892,
+            "colors": ["Red", "Black"],
+            "logo": "georgia.png"
+          },
+          {
+            "id": "ncaa_fbs_010",
+            "name": "Texas A&M Aggies",
+            "school": "Texas A&M University",
+            "division": "FBS",
+            "conference": "SEC",
+            "region": "South",
+            "founded": 1871,
+            "colors": ["Maroon", "White"],
+            "logo": "tamu.png"
+          },
+          {
+            "id": "ncaa_fbs_011",
+            "name": "Notre Dame Fighting Irish",
+            "school": "University of Notre Dame",
+            "division": "FBS",
+            "conference": "Independent",
+            "region": "Midwest",
+            "founded": 1842,
+            "colors": ["Gold", "Blue"],
+            "logo": "nd.png"
+          },
+          {
+            "id": "ncaa_fbs_012",
+            "name": "Penn State Nittany Lions",
+            "school": "Pennsylvania State University",
+            "division": "FBS",
+            "conference": "Big Ten",
+            "region": "Northeast",
+            "founded": 1855,
+            "colors": ["Navy Blue", "White"],
+            "logo": "psu.png"
+          },
+          {
+            "id": "ncaa_fbs_013",
+            "name": "Michigan Wolverines",
+            "school": "University of Michigan",
+            "division": "FBS",
+            "conference": "Big Ten",
+            "region": "Midwest",
+            "founded": 1817,
+            "colors": ["Blue", "Gold"],
+            "logo": "michigan.png"
+          },
+          {
+            "id": "ncaa_fbs_014",
+            "name": "Oklahoma State Cowboys",
+            "school": "Oklahoma State University",
+            "division": "FBS",
+            "conference": "Big 12",
+            "region": "South",
+            "founded": 1890,
+            "colors": ["Orange", "Black"],
+            "logo": "okstate.png"
+          },
+          {
+            "id": "ncaa_fbs_015",
+            "name": "Nebraska Cornhuskers",
+            "school": "University of Nebraska",
+            "division": "FBS",
+            "conference": "Big Ten",
+            "region": "Midwest",
+            "founded": 1869,
+            "colors": ["Scarlet", "White"],
+            "logo": "nebraska.png"
+          },
+          {
+            "id": "ncaa_fbs_016",
+            "name": "Tennessee Volunteers",
+            "school": "University of Tennessee",
+            "division": "FBS",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1794,
+            "colors": ["Orange", "White"],
+            "logo": "tennessee.png"
+          },
+          {
+            "id": "ncaa_fbs_017",
+            "name": "Florida State Seminoles",
+            "school": "Florida State University",
+            "division": "FBS",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1851,
+            "colors": ["Garnet", "Gold"],
+            "logo": "fsu.png"
+          },
+          {
+            "id": "ncaa_fbs_018",
+            "name": "Miami Hurricanes",
+            "school": "University of Miami",
+            "division": "FBS",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1925,
+            "colors": ["Green", "Orange"],
+            "logo": "miami.png"
+          },
+          {
+            "id": "ncaa_fbs_019",
+            "name": "Virginia Tech Hokies",
+            "school": "Virginia Tech",
+            "division": "FBS",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1872,
+            "colors": ["Burnt Orange", "Maroon"],
+            "logo": "vt.png"
+          },
+          {
+            "id": "ncaa_fbs_020",
+            "name": "North Carolina Tar Heels",
+            "school": "University of North Carolina",
+            "division": "FBS",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1789,
+            "colors": ["Light Blue", "White"],
+            "logo": "unc_fb.png"
+          }
+        ],
+        "fcs": [
+          {
+            "id": "ncaa_fcs_001",
+            "name": "North Dakota State Bison",
+            "school": "North Dakota State University",
+            "division": "FCS",
+            "conference": "Missouri Valley",
+            "region": "Midwest",
+            "founded": 1907,
+            "colors": ["Green", "Yellow"],
+            "logo": "ndsu.png"
+          },
+          {
+            "id": "ncaa_fcs_002",
+            "name": "James Madison Dukes",
+            "school": "James Madison University",
+            "division": "FCS",
+            "conference": "CAA",
+            "region": "Northeast",
+            "founded": 1909,
+            "colors": ["Purple", "Gold"],
+            "logo": "jmu.png"
+          },
+          {
+            "id": "ncaa_fcs_003",
+            "name": "Delaware Fightin' Blue Hens",
+            "school": "University of Delaware",
+            "division": "FCS",
+            "conference": "CAA",
+            "region": "Northeast",
+            "founded": 1743,
+            "colors": ["Navy Blue", "Gold"],
+            "logo": "delaware.png"
+          },
+          {
+            "id": "ncaa_fcs_004",
+            "name": "Towson Tigers",
+            "school": "Towson University",
+            "division": "FCS",
+            "conference": "CAA",
+            "region": "Northeast",
+            "founded": 1866,
+            "colors": ["Black", "Gold"],
+            "logo": "towson.png"
+          },
+          {
+            "id": "ncaa_fcs_005",
+            "name": "South Dakota State Jackrabbits",
+            "school": "South Dakota State University",
+            "division": "FCS",
+            "conference": "Missouri Valley",
+            "region": "Midwest",
+            "founded": 1881,
+            "colors": ["Yellow", "Blue"],
+            "logo": "sdsu.png"
+          },
+          {
+            "id": "ncaa_fcs_006",
+            "name": "Eastern Washington Eagles",
+            "school": "Eastern Washington University",
+            "division": "FCS",
+            "conference": "Big Sky",
+            "region": "West",
+            "founded": 1882,
+            "colors": ["Red", "White"],
+            "logo": "ewu.png"
+          },
+          {
+            "id": "ncaa_fcs_007",
+            "name": "Montana Grizzlies",
+            "school": "University of Montana",
+            "division": "FCS",
+            "conference": "Big Sky",
+            "region": "West",
+            "founded": 1885,
+            "colors": ["Maroon", "Silver"],
+            "logo": "montana.png"
+          },
+          {
+            "id": "ncaa_fcs_008",
+            "name": "UC Davis Aggies",
+            "school": "University of California, Davis",
+            "division": "FCS",
+            "conference": "Big Sky",
+            "region": "West",
+            "founded": 1905,
+            "colors": ["Blue", "Gold"],
+            "logo": "ucdavis.png"
+          },
+          {
+            "id": "ncaa_fcs_009",
+            "name": "Southeastern Louisiana Lions",
+            "school": "Southeastern Louisiana University",
+            "division": "FCS",
+            "conference": "Southland",
+            "region": "South",
+            "founded": 1925,
+            "colors": ["Green", "Gold"],
+            "logo": "selu.png"
+          },
+          {
+            "id": "ncaa_fcs_010",
+            "name": "Nicholls State Colonels",
+            "school": "Nicholls State University",
+            "division": "FCS",
+            "conference": "Southland",
+            "region": "South",
+            "founded": 1948,
+            "colors": ["Red", "Black"],
+            "logo": "nicholls.png"
+          }
+        ],
+        "division2": [
+          {
+            "id": "ncaa_d2_001",
+            "name": "West Texas A&M Buffaloes",
+            "school": "West Texas A&M University",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1909,
+            "colors": ["Purple", "White"],
+            "logo": "wtam.png"
+          },
+          {
+            "id": "ncaa_d2_002",
+            "name": "Colorado State Pueblo ThunderWolves",
+            "school": "Colorado State University Pueblo",
+            "division": "Division II",
+            "conference": "RMAC",
+            "region": "West",
+            "founded": 1933,
+            "colors": ["Green", "Gold"],
+            "logo": "csup.png"
+          },
+          {
+            "id": "ncaa_d2_003",
+            "name": "Texas A&M Kingsville Javelinas",
+            "school": "Texas A&M University-Kingsville",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1925,
+            "colors": ["Green", "White"],
+            "logo": "tamuk.png"
+          },
+          {
+            "id": "ncaa_d2_004",
+            "name": "Angelo State Rams",
+            "school": "Angelo State University",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1928,
+            "colors": ["Maroon", "Gold"],
+            "logo": "angelo.png"
+          },
+          {
+            "id": "ncaa_d2_005",
+            "name": "New Mexico Highlands Cowboys",
+            "school": "New Mexico Highlands University",
+            "division": "Division II",
+            "conference": "RMAC",
+            "region": "West",
+            "founded": 1893,
+            "colors": ["Silver", "Black"],
+            "logo": "nmhu.png"
+          },
+          {
+            "id": "ncaa_d2_006",
+            "name": "Central Missouri Mules",
+            "school": "University of Central Missouri",
+            "division": "Division II",
+            "conference": "MIAA",
+            "region": "Midwest",
+            "founded": 1871,
+            "colors": ["Black", "Gold"],
+            "logo": "ucm.png"
+          },
+          {
+            "id": "ncaa_d2_007",
+            "name": "Pittsburg State Gorillas",
+            "school": "Pittsburg State University",
+            "division": "Division II",
+            "conference": "MIAA",
+            "region": "Midwest",
+            "founded": 1903,
+            "colors": ["Crimson", "Gold"],
+            "logo": "pittstate.png"
+          },
+          {
+            "id": "ncaa_d2_008",
+            "name": "Tarleton State Texans",
+            "school": "Tarleton State University",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1899,
+            "colors": ["Purple", "White"],
+            "logo": "tarleton.png"
+          }
+        ],
+        "division3": [
+          {
+            "id": "ncaa_d3_001",
+            "name": "Mount Union Purple Raiders",
+            "school": "University of Mount Union",
+            "division": "Division III",
+            "conference": "OAC",
+            "region": "Midwest",
+            "founded": 1846,
+            "colors": ["Purple", "White"],
+            "logo": "mu.png"
+          },
+          {
+            "id": "ncaa_d3_002",
+            "name": "Ithaca Bombers",
+            "school": "Ithaca College",
+            "division": "Division III",
+            "conference": "LIBERTY",
+            "region": "Northeast",
+            "founded": 1892,
+            "colors": ["Gold", "Blue"],
+            "logo": "ithaca.png"
+          },
+          {
+            "id": "ncaa_d3_003",
+            "name": "Hardin-Simmons Cowboys",
+            "school": "Hardin-Simmons University",
+            "division": "Division III",
+            "conference": "ASC",
+            "region": "South",
+            "founded": 1891,
+            "colors": ["Purple", "Gold"],
+            "logo": "hsu.png"
+          },
+          {
+            "id": "ncaa_d3_004",
+            "name": "Mary Hardin-Baylor Crusaders",
+            "school": "University of Mary Hardin-Baylor",
+            "division": "Division III",
+            "conference": "ASC",
+            "region": "South",
+            "founded": 1845,
+            "colors": ["Purple", "Gold"],
+            "logo": "umhb.png"
+          },
+          {
+            "id": "ncaa_d3_005",
+            "name": "St. John's Johnnies",
+            "school": "Saint John's University",
+            "division": "Division III",
+            "conference": "MIAC",
+            "region": "Midwest",
+            "founded": 1857,
+            "colors": ["Red", "White"],
+            "logo": "sjohn.png"
+          },
+          {
+            "id": "ncaa_d3_006",
+            "name": "Trinity Tigers",
+            "school": "Trinity University",
+            "division": "Division III",
+            "conference": "ASC",
+            "region": "South",
+            "founded": 1869,
+            "colors": ["Navy", "Orange"],
+            "logo": "trinity.png"
+          }
+        ]
+      },
+      "njcaa": {
+        "division1": [
+          {
+            "id": "njcaa_d1_001",
+            "name": "Iowa Central Tritons",
+            "school": "Iowa Central Community College",
+            "division": "NJCAA Division I",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1966,
+            "colors": ["Black", "Gold"],
+            "logo": "ic.png"
+          },
+          {
+            "id": "njcaa_d1_002",
+            "name": "Iowa Lakes Lakers",
+            "school": "Iowa Lakes Community College",
+            "division": "NJCAA Division I",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1967,
+            "colors": ["Royal Blue", "Gold"],
+            "logo": "il.png"
+          },
+          {
+            "id": "njcaa_d1_003",
+            "name": "Hutchinson Community College Dragons",
+            "school": "Hutchinson Community College",
+            "division": "NJCAA Division I",
+            "conference": "Jayhawk",
+            "region": "Midwest",
+            "founded": 1901,
+            "colors": ["Blue", "Red"],
+            "logo": "hutchinson.png"
+          },
+          {
+            "id": "njcaa_d1_004",
+            "name": "Iowa Western Reivers",
+            "school": "Iowa Western Community College",
+            "division": "NJCAA Division I",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1966,
+            "colors": ["Blue", "Gold"],
+            "logo": "iwestern.png"
+          },
+          {
+            "id": "njcaa_d1_005",
+            "name": "Northeastern Oklahoma A&M Norse",
+            "school": "Northeastern Oklahoma A&M College",
+            "division": "NJCAA Division I",
+            "conference": "Jayhawk",
+            "region": "Midwest",
+            "founded": 1913,
+            "colors": ["Black", "Gold"],
+            "logo": "neosu.png"
+          },
+          {
+            "id": "njcaa_d1_006",
+            "name": "SUNY Delhi Broncos",
+            "school": "SUNY College of Technology at Delhi",
+            "division": "NJCAA Division I",
+            "conference": "NJCAA",
+            "region": "Northeast",
+            "founded": 1913,
+            "colors": ["Red", "White"],
+            "logo": "delhi.png"
+          }
+        ],
+        "division2": [
+          {
+            "id": "njcaa_d2_001",
+            "name": "Cisco College Wranglers",
+            "school": "Cisco College",
+            "division": "NJCAA Division II",
+            "conference": "WJCAC",
+            "region": "South",
+            "founded": 1940,
+            "colors": ["Red", "White"],
+            "logo": "cisco.png"
+          },
+          {
+            "id": "njcaa_d2_002",
+            "name": "Trinity Valley Community College",
+            "school": "Trinity Valley Community College",
+            "division": "NJCAA Division II",
+            "conference": "WJCAC",
+            "region": "South",
+            "founded": 1972,
+            "colors": ["Purple", "Gold"],
+            "logo": "tvcc.png"
+          },
+          {
+            "id": "njcaa_d2_003",
+            "name": "Snow College Badgers",
+            "school": "Snow College",
+            "division": "NJCAA Division II",
+            "conference": "NJCAA",
+            "region": "West",
+            "founded": 1888,
+            "colors": ["Red", "White"],
+            "logo": "snow.png"
+          },
+          {
+            "id": "njcaa_d2_004",
+            "name": "Iowa Central CC Tritons",
+            "school": "Iowa Central Community College",
+            "division": "NJCAA Division II",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1966,
+            "colors": ["Black", "Gold"],
+            "logo": "icc_d2.png"
+          }
+        ],
+        "division3": [
+          {
+            "id": "njcaa_d3_001",
+            "name": "Navajo Nation Skyhawks",
+            "school": "Navajo Nation College",
+            "division": "NJCAA Division III",
+            "conference": "NJCAA",
+            "region": "Southwest",
+            "founded": 2001,
+            "colors": ["Red", "White"],
+            "logo": "navajo.png"
+          },
+          {
+            "id": "njcaa_d3_002",
+            "name": "Diné College Eagles",
+            "school": "Diné College",
+            "division": "NJCAA Division III",
+            "conference": "NJCAA",
+            "region": "Southwest",
+            "founded": 1968,
+            "colors": ["Red", "White"],
+            "logo": "dine.png"
+          },
+          {
+            "id": "njcaa_d3_003",
+            "name": "Sitting Bull College Invaders",
+            "school": "Sitting Bull College",
+            "division": "NJCAA Division III",
+            "conference": "NJCAA",
+            "region": "North",
+            "founded": 1973,
+            "colors": ["Blue", "Red"],
+            "logo": "sbc.png"
+          }
+        ]
+      },
+      "cccaa": [
+        {
+          "id": "cccaa_001",
+          "name": "Merced College Hawks",
+          "school": "Merced College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1962,
+          "colors": ["Red", "Gold"],
+          "logo": "merced.png"
+        },
+        {
+          "id": "cccaa_002",
+          "name": "Hartnell College Panthers",
+          "school": "Hartnell College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1927,
+          "colors": ["Maroon", "White"],
+          "logo": "hartnell.png"
+        },
+        {
+          "id": "cccaa_003",
+          "name": "Chabot College Gladiators",
+          "school": "Chabot College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1961,
+          "colors": ["Red", "Black"],
+          "logo": "chabot.png"
+        },
+        {
+          "id": "cccaa_004",
+          "name": "De Anza College Dons",
+          "school": "De Anza College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1961,
+          "colors": ["Green", "Gold"],
+          "logo": "deanza.png"
+        },
+        {
+          "id": "cccaa_005",
+          "name": "Foothill College Owls",
+          "school": "Foothill College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1957,
+          "colors": ["Red", "White"],
+          "logo": "foothill.png"
+        }
+      ]
+    },
+    "basketball": {
+      "ncaa": {
+        "d1": [
+          {
+            "id": "ncaa_bball_d1_001",
+            "name": "Duke Blue Devils",
+            "school": "Duke University",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1905,
+            "colors": ["Duke Blue", "White"],
+            "logo": "duke.png"
+          },
+          {
+            "id": "ncaa_bball_d1_002",
+            "name": "Kansas Jayhawks",
+            "school": "University of Kansas",
+            "division": "Division I",
+            "conference": "Big 12",
+            "region": "Midwest",
+            "founded": 1898,
+            "colors": ["Crimson", "Blue"],
+            "logo": "kansas.png"
+          },
+          {
+            "id": "ncaa_bball_d1_003",
+            "name": "UNC Tar Heels",
+            "school": "University of North Carolina",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1910,
+            "colors": ["Carolina Blue", "White"],
+            "logo": "unc.png"
+          },
+          {
+            "id": "ncaa_bball_d1_004",
+            "name": "UCLA Bruins",
+            "school": "University of California, Los Angeles",
+            "division": "Division I",
+            "conference": "Pac-12",
+            "region": "West",
+            "founded": 1920,
+            "colors": ["Blue", "Gold"],
+            "logo": "ucla.png"
+          },
+          {
+            "id": "ncaa_bball_d1_005",
+            "name": "Michigan State Spartans",
+            "school": "Michigan State University",
+            "division": "Division I",
+            "conference": "Big Ten",
+            "region": "Midwest",
+            "founded": 1898,
+            "colors": ["Green", "White"],
+            "logo": "msu.png"
+          },
+          {
+            "id": "ncaa_bball_d1_006",
+            "name": "Louisville Cardinals",
+            "school": "University of Louisville",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1912,
+            "colors": ["Red", "White"],
+            "logo": "louisville.png"
+          },
+          {
+            "id": "ncaa_bball_d1_007",
+            "name": "Kentucky Wildcats",
+            "school": "University of Kentucky",
+            "division": "Division I",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1903,
+            "colors": ["Blue", "White"],
+            "logo": "kentucky.png"
+          },
+          {
+            "id": "ncaa_bball_d1_008",
+            "name": "Syracuse Orange",
+            "school": "Syracuse University",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Northeast",
+            "founded": 1901,
+            "colors": ["Orange", "White"],
+            "logo": "syracuse.png"
+          },
+          {
+            "id": "ncaa_bball_d1_009",
+            "name": "Villanova Wildcats",
+            "school": "Villanova University",
+            "division": "Division I",
+            "conference": "Big East",
+            "region": "Northeast",
+            "founded": 1926,
+            "colors": ["Navy Blue", "White"],
+            "logo": "villanova.png"
+          },
+          {
+            "id": "ncaa_bball_d1_010",
+            "name": "Texas Tech Red Raiders",
+            "school": "Texas Tech University",
+            "division": "Division I",
+            "conference": "Big 12",
+            "region": "South",
+            "founded": 1927,
+            "colors": ["Red", "Black"],
+            "logo": "texastech.png"
+          },
+          {
+            "id": "ncaa_bball_d1_011",
+            "name": "Gonzaga Bulldogs",
+            "school": "Gonzaga University",
+            "division": "Division I",
+            "conference": "WCC",
+            "region": "West",
+            "founded": 1909,
+            "colors": ["Navy", "Red"],
+            "logo": "gonzaga.png"
+          },
+          {
+            "id": "ncaa_bball_d1_012",
+            "name": "Auburn Tigers",
+            "school": "Auburn University",
+            "division": "Division I",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1913,
+            "colors": ["Orange", "Navy"],
+            "logo": "auburn.png"
+          },
+          {
+            "id": "ncaa_bball_d1_013",
+            "name": "Alabama Crimson Tide",
+            "school": "University of Alabama",
+            "division": "Division I",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1892,
+            "colors": ["Crimson", "White"],
+            "logo": "alabama_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_014",
+            "name": "Ohio State Buckeyes",
+            "school": "Ohio State University",
+            "division": "Division I",
+            "conference": "Big Ten",
+            "region": "Midwest",
+            "founded": 1890,
+            "colors": ["Scarlet", "Gray"],
+            "logo": "osu_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_015",
+            "name": "Texas Longhorns",
+            "school": "University of Texas",
+            "division": "Division I",
+            "conference": "Big 12",
+            "region": "South",
+            "founded": 1893,
+            "colors": ["Burnt Orange", "White"],
+            "logo": "texas_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_016",
+            "name": "Oklahoma Sooners",
+            "school": "University of Oklahoma",
+            "division": "Division I",
+            "conference": "Big 12",
+            "region": "South",
+            "founded": 1895,
+            "colors": ["Crimson", "Cream"],
+            "logo": "oklahoma_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_017",
+            "name": "USC Trojans",
+            "school": "University of Southern California",
+            "division": "Division I",
+            "conference": "Pac-12",
+            "region": "West",
+            "founded": 1888,
+            "colors": ["Cardinal", "Gold"],
+            "logo": "usc_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_018",
+            "name": "Florida Gators",
+            "school": "University of Florida",
+            "division": "Division I",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1906,
+            "colors": ["Orange", "Blue"],
+            "logo": "florida_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_019",
+            "name": "Notre Dame Fighting Irish",
+            "school": "University of Notre Dame",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Midwest",
+            "founded": 1842,
+            "colors": ["Gold", "Blue"],
+            "logo": "nd_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_020",
+            "name": "Penn State Nittany Lions",
+            "school": "Pennsylvania State University",
+            "division": "Division I",
+            "conference": "Big Ten",
+            "region": "Northeast",
+            "founded": 1855,
+            "colors": ["Navy Blue", "White"],
+            "logo": "psu_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_021",
+            "name": "Michigan Wolverines",
+            "school": "University of Michigan",
+            "division": "Division I",
+            "conference": "Big Ten",
+            "region": "Midwest",
+            "founded": 1817,
+            "colors": ["Blue", "Gold"],
+            "logo": "michigan_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_022",
+            "name": "LSU Tigers",
+            "school": "Louisiana State University",
+            "division": "Division I",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1893,
+            "colors": ["Purple", "Gold"],
+            "logo": "lsu_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_023",
+            "name": "Tennessee Volunteers",
+            "school": "University of Tennessee",
+            "division": "Division I",
+            "conference": "SEC",
+            "region": "Southeast",
+            "founded": 1794,
+            "colors": ["Orange", "White"],
+            "logo": "tennessee_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_024",
+            "name": "Florida State Seminoles",
+            "school": "Florida State University",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1851,
+            "colors": ["Garnet", "Gold"],
+            "logo": "fsu_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d1_025",
+            "name": "Miami Hurricanes",
+            "school": "University of Miami",
+            "division": "Division I",
+            "conference": "ACC",
+            "region": "Southeast",
+            "founded": 1925,
+            "colors": ["Green", "Orange"],
+            "logo": "miami_bb.png"
+          }
+        ],
+        "d2": [
+          {
+            "id": "ncaa_bball_d2_001",
+            "name": "Valdosta State Blazers",
+            "school": "Valdosta State University",
+            "division": "Division II",
+            "conference": "Gulf South",
+            "region": "Southeast",
+            "founded": 1947,
+            "colors": ["Red", "Black"],
+            "logo": "vsu.png"
+          },
+          {
+            "id": "ncaa_bball_d2_002",
+            "name": "Central Missouri Mules",
+            "school": "University of Central Missouri",
+            "division": "Division II",
+            "conference": "MIAA",
+            "region": "Midwest",
+            "founded": 1871,
+            "colors": ["Black", "Gold"],
+            "logo": "ucm.png"
+          },
+          {
+            "id": "ncaa_bball_d2_003",
+            "name": "Colorado State Pueblo ThunderWolves",
+            "school": "Colorado State University Pueblo",
+            "division": "Division II",
+            "conference": "RMAC",
+            "region": "West",
+            "founded": 1933,
+            "colors": ["Green", "Gold"],
+            "logo": "csup_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d2_004",
+            "name": "Pittsburg State Gorillas",
+            "school": "Pittsburg State University",
+            "division": "Division II",
+            "conference": "MIAA",
+            "region": "Midwest",
+            "founded": 1903,
+            "colors": ["Crimson", "Gold"],
+            "logo": "pittstate.png"
+          },
+          {
+            "id": "ncaa_bball_d2_005",
+            "name": "New Mexico Highlands Cowboys",
+            "school": "New Mexico Highlands University",
+            "division": "Division II",
+            "conference": "RMAC",
+            "region": "West",
+            "founded": 1893,
+            "colors": ["Silver", "Black"],
+            "logo": "nmhu.png"
+          },
+          {
+            "id": "ncaa_bball_d2_006",
+            "name": "West Texas A&M Buffaloes",
+            "school": "West Texas A&M University",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1909,
+            "colors": ["Purple", "White"],
+            "logo": "wtam_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d2_007",
+            "name": "Texas A&M Kingsville Javelinas",
+            "school": "Texas A&M University-Kingsville",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1925,
+            "colors": ["Green", "White"],
+            "logo": "tamuk_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d2_008",
+            "name": "Angelo State Rams",
+            "school": "Angelo State University",
+            "division": "Division II",
+            "conference": "LSC",
+            "region": "South",
+            "founded": 1928,
+            "colors": ["Maroon", "Gold"],
+            "logo": "angelo_bb.png"
+          }
+        ],
+        "d3": [
+          {
+            "id": "ncaa_bball_d3_001",
+            "name": "Brandeis Judges",
+            "school": "Brandeis University",
+            "division": "Division III",
+            "conference": "NESCAC",
+            "region": "Northeast",
+            "founded": 1948,
+            "colors": ["Blue", "White"],
+            "logo": "brandeis.png"
+          },
+          {
+            "id": "ncaa_bball_d3_002",
+            "name": "Williams Ephs",
+            "school": "Williams College",
+            "division": "Division III",
+            "conference": "NESCAC",
+            "region": "Northeast",
+            "founded": 1791,
+            "colors": ["Purple", "Gold"],
+            "logo": "williams.png"
+          },
+          {
+            "id": "ncaa_bball_d3_003",
+            "name": "Middlebury Panthers",
+            "school": "Middlebury College",
+            "division": "Division III",
+            "conference": "NESCAC",
+            "region": "Northeast",
+            "founded": 1800,
+            "colors": ["Green", "White"],
+            "logo": "middlebury.png"
+          },
+          {
+            "id": "ncaa_bball_d3_004",
+            "name": "Mount Union Purple Raiders",
+            "school": "University of Mount Union",
+            "division": "Division III",
+            "conference": "OAC",
+            "region": "Midwest",
+            "founded": 1846,
+            "colors": ["Purple", "White"],
+            "logo": "mu_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d3_005",
+            "name": "Ithaca Bombers",
+            "school": "Ithaca College",
+            "division": "Division III",
+            "conference": "LIBERTY",
+            "region": "Northeast",
+            "founded": 1892,
+            "colors": ["Gold", "Blue"],
+            "logo": "ithaca_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d3_006",
+            "name": "Trinity Tigers",
+            "school": "Trinity University",
+            "division": "Division III",
+            "conference": "ASC",
+            "region": "South",
+            "founded": 1869,
+            "colors": ["Navy", "Orange"],
+            "logo": "trinity_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d3_007",
+            "name": "Hardin-Simmons Cowboys",
+            "school": "Hardin-Simmons University",
+            "division": "Division III",
+            "conference": "ASC",
+            "region": "South",
+            "founded": 1891,
+            "colors": ["Purple", "Gold"],
+            "logo": "hsu_bb.png"
+          },
+          {
+            "id": "ncaa_bball_d3_008",
+            "name": "Mary Hardin-Baylor Crusaders",
+            "school": "University of Mary Hardin-Baylor",
+            "division": "Division III",
+            "conference": "ASC",
+            "region": "South",
+            "founded": 1845,
+            "colors": ["Purple", "Gold"],
+            "logo": "umhb_bb.png"
+          }
+        ]
+      },
+      "njcaa": {
+        "division1": [
+          {
+            "id": "njcaa_bball_d1_001",
+            "name": "Iowa Central Tritons",
+            "school": "Iowa Central Community College",
+            "division": "NJCAA",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1966,
+            "colors": ["Black", "Gold"],
+            "logo": "ic_bball.png"
+          },
+          {
+            "id": "njcaa_bball_d1_002",
+            "name": "Iowa Lakes Lakers",
+            "school": "Iowa Lakes Community College",
+            "division": "NJCAA",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1967,
+            "colors": ["Royal Blue", "Gold"],
+            "logo": "il_bball.png"
+          },
+          {
+            "id": "njcaa_bball_d1_003",
+            "name": "Hutchinson Community College Dragons",
+            "school": "Hutchinson Community College",
+            "division": "NJCAA",
+            "conference": "Jayhawk",
+            "region": "Midwest",
+            "founded": 1901,
+            "colors": ["Green", "White"],
+            "logo": "hutchinson_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d1_004",
+            "name": "Iowa Western Reivers",
+            "school": "Iowa Western Community College",
+            "division": "NJCAA",
+            "conference": "ICCAC",
+            "region": "Midwest",
+            "founded": 1966,
+            "colors": ["Blue", "Gold"],
+            "logo": "iwestern_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d1_005",
+            "name": "Northeastern Oklahoma A&M Norse",
+            "school": "Northeastern Oklahoma A&M College",
+            "division": "NJCAA",
+            "conference": "Jayhawk",
+            "region": "Midwest",
+            "founded": 1913,
+            "colors": ["Black", "Gold"],
+            "logo": "neosu_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d1_006",
+            "name": "Pratt Community College Beavers",
+            "school": "Pratt Community College",
+            "division": "NJCAA",
+            "conference": "Jayhawk",
+            "region": "Midwest",
+            "founded": 1907,
+            "colors": ["Brown", "White"],
+            "logo": "pratt.png"
+          }
+        ],
+        "division2": [
+          {
+            "id": "njcaa_bball_d2_001",
+            "name": "Cisco College Wranglers",
+            "school": "Cisco College",
+            "division": "NJCAA",
+            "conference": "WJCAC",
+            "region": "South",
+            "founded": 1940,
+            "colors": ["Red", "White"],
+            "logo": "cisco_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d2_002",
+            "name": "Trinity Valley Community College",
+            "school": "Trinity Valley Community College",
+            "division": "NJCAA",
+            "conference": "WJCAC",
+            "region": "South",
+            "founded": 1972,
+            "colors": ["Purple", "Gold"],
+            "logo": "tvcc_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d2_003",
+            "name": "Snow College Badgers",
+            "school": "Snow College",
+            "division": "NJCAA",
+            "conference": "NJCAA",
+            "region": "West",
+            "founded": 1888,
+            "colors": ["Red", "White"],
+            "logo": "snow_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d2_004",
+            "name": "Arizona Western College Matadors",
+            "school": "Arizona Western College",
+            "division": "NJCAA",
+            "conference": "NJCAA",
+            "region": "West",
+            "founded": 1962,
+            "colors": ["Blue", "Gold"],
+            "logo": "awc.png"
+          }
+        ],
+        "division3": [
+          {
+            "id": "njcaa_bball_d3_001",
+            "name": "Navajo Nation Skyhawks",
+            "school": "Navajo Nation College",
+            "division": "NJCAA",
+            "conference": "NJCAA",
+            "region": "Southwest",
+            "founded": 2001,
+            "colors": ["Red", "White"],
+            "logo": "navajo_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d3_002",
+            "name": "Diné College Eagles",
+            "school": "Diné College",
+            "division": "NJCAA",
+            "conference": "NJCAA",
+            "region": "Southwest",
+            "founded": 1968,
+            "colors": ["Red", "White"],
+            "logo": "dine_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d3_003",
+            "name": "Sitting Bull College Invaders",
+            "school": "Sitting Bull College",
+            "division": "NJCAA",
+            "conference": "NJCAA",
+            "region": "North",
+            "founded": 1973,
+            "colors": ["Blue", "Red"],
+            "logo": "sbc_bb.png"
+          },
+          {
+            "id": "njcaa_bball_d3_004",
+            "name": "Bay State College Pandas",
+            "school": "Bay State College",
+            "division": "NJCAA",
+            "conference": "NJCAA",
+            "region": "Northeast",
+            "founded": 1956,
+            "colors": ["Navy", "White"],
+            "logo": "baystate.png"
+          }
+        ]
+      },
+      "cccaa": [
+        {
+          "id": "cccaa_bball_001",
+          "name": "Merced College Hawks",
+          "school": "Merced College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1962,
+          "colors": ["Red", "Gold"],
+          "logo": "merced_bball.png"
+        },
+        {
+          "id": "cccaa_bball_002",
+          "name": "Hartnell College Panthers",
+          "school": "Hartnell College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1927,
+          "colors": ["Maroon", "White"],
+          "logo": "hartnell_bball.png"
+        },
+        {
+          "id": "cccaa_bball_003",
+          "name": "Chabot College Gladiators",
+          "school": "Chabot College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1961,
+          "colors": ["Red", "Black"],
+          "logo": "chabot_bb.png"
+        },
+        {
+          "id": "cccaa_bball_004",
+          "name": "De Anza College Dons",
+          "school": "De Anza College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1961,
+          "colors": ["Green", "Gold"],
+          "logo": "deanza_bb.png"
+        },
+        {
+          "id": "cccaa_bball_005",
+          "name": "Foothill College Owls",
+          "school": "Foothill College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1957,
+          "colors": ["Red", "White"],
+          "logo": "foothill_bb.png"
+        },
+        {
+          "id": "cccaa_bball_006",
+          "name": "Skyline College Titans",
+          "school": "Skyline College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1967,
+          "colors": ["Blue", "Gold"],
+          "logo": "skyline.png"
+        },
+        {
+          "id": "cccaa_bball_007",
+          "name": "Ohlone College Renegades",
+          "school": "Ohlone College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1970,
+          "colors": ["Red", "White"],
+          "logo": "ohlone.png"
+        },
+        {
+          "id": "cccaa_bball_008",
+          "name": "Evergreen Valley College Quetzals",
+          "school": "Evergreen Valley College",
+          "division": "CCCAA",
+          "conference": "CCCAA",
+          "region": "West",
+          "founded": 1975,
+          "colors": ["Green", "White"],
+          "logo": "evc.png"
+        }
+      ]
+    }
+  }
+}
