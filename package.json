@@ -1,0 +1,12 @@
+{
+  "name": "sports-game-hub",
+  "version": "1.0.0",
+  "description": "Multi-Sport Game Hub",
+  "main": "server/routes/index.js",
+  "scripts": {
+    "start": "node server/routes/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
