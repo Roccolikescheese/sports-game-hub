@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Game Hub 🏆</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Main Menu -->
+        <div id="mainMenu" class="screen active">
+            <div class="menu-container">
+                <h1>🏆 Sports Game Hub</h1>
+                <p>Multi-Sport Tournament System</p>
+                <div class="menu-buttons">
+                    <button class="btn btn-primary" onclick="startMarchMadness()">🏀 March Madness</button>
+                    <button class="btn btn-secondary" onclick="showQuickPlay()">⚡ Quick Match</button>
+                    <button class="btn btn-secondary" onclick="showAbout()">ℹ️ About</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- March Madness -->
+        <div id="marchMadnessMenu" class="screen">
+            <div class="header">
+                <button class="btn-back" onclick="backToMenu()">← Back</button>
+                <h2>🏆 March Madness Tournament</h2>
+            </div>
+            <div class="content">
+                <div class="tournament-options">
+                    <button class="btn btn-primary" onclick="createTournament()">Create New Tournament</button>
+                    <button class="btn btn-secondary" onclick="loadTournament()">Load Tournament</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tournament Creator -->
+        <div id="tournamentCreator" class="screen">
+            <div class="header">
+                <button class="btn-back" onclick="backToMarchMadness()">← Back</button>
+                <h2>Create Tournament</h2>
+            </div>
+            <div class="content">
+                <div class="tournament-form">
+                    <label>Tournament Name:</label>
+                    <input type="text" id="tournamentName" placeholder="Enter tournament name" value="March Madness 2026">
+                    
+                    <label>Select Divisions:</label>
+                    <div class="division-selector">
+                        <label><input type="checkbox" value="NCAA D1" checked> NCAA Division I</label>
+                        <label><input type="checkbox" value="NCAA D2"> NCAA Division II</label>
+                        <label><input type="checkbox" value="NCAA D3"> NCAA Division III</label>
+                    </div>
+                    
+                    <label>Select Teams (max 64):</label>
+                    <div id="teamSelector" class="team-selector"></div>
+                    
+                    <div class="form-actions">
+                        <button class="btn btn-primary" onclick="startTournament()">Start Tournament</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bracket View -->
+        <div id="bracketView" class="screen">
+            <div class="header">
+                <button class="btn-back" onclick="backToMarchMadness()">← Back</button>
+                <h2 id="tournamentTitle">Tournament Bracket</h2>
+            </div>
+            <div class="content">
+                <div class="bracket-container">
+                    <div id="bracketDisplay" class="bracket"></div>
+                </div>
+                <div class="bracket-controls">
+                    <button class="btn btn-secondary" onclick="previousRound()">← Previous Round</button>
+                    <span id="roundInfo">Round 1</span>
+                    <button class="btn btn-secondary" onclick="nextRound()">Next Round →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Play -->
+        <div id="gamePlay" class="screen">
+            <div class="header">
+                <button class="btn-back" onclick="quitGame()">← Quit</button>
+                <h2>🏀 Game in Progress</h2>
+            </div>
+            <div class="content">
+                <div class="game-container">
+                    <div class="scoreboard">
+                        <div class="team-score">
+                            <h3 id="team1Name">Team 1</h3>
+                            <div class="score-display" id="team1Score">0</div>
+                            <div class="stats" id="team1Stats"></div>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team-score">
+                            <h3 id="team2Name">Team 2</h3>
+                            <div class="score-display" id="team2Score">0</div>
+                            <div class="stats" id="team2Stats"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="game-actions">
+                        <div class="play-controls">
+                            <button class="btn btn-primary" onclick="playGame()" id="playBtn">▶️ Play Match</button>
+                            <button class="btn btn-secondary" onclick="simulateGame()">⚡ Simulate</button>
+                        </div>
+                    </div>
+                    
+                    <div id="gameLog" class="game-log"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Match Result -->
+        <div id="matchResult" class="screen">
+            <div class="header">
+                <h2>Match Result</h2>
+            </div>
+            <div class="content">
+                <div class="result-container">
+                    <div class="result-content">
+                        <h3 id="winnerName">Winner</h3>
+                        <div class="final-score">
+                            <span id="finalScore1">0</span> - <span id="finalScore2">0</span>
+                        </div>
+                        <p id="resultMessage"></p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-primary" onclick="continueToNextMatch()">Continue Tournament</button>
+                        <button class="btn btn-secondary" onclick="backToBracket()">View Bracket</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Play -->
+        <div id="quickPlayMenu" class="screen">
+            <div class="header">
+                <button class="btn-back" onclick="backToMenu()">← Back</button>
+                <h2>⚡ Quick Match</h2>
+            </div>
+            <div class="content">
+                <div class="quick-play-form">
+                    <label>Select Team 1:</label>
+                    <select id="quickTeam1" class="team-select">
+                        <option>Loading teams...</option>
+                    </select>
+                    
+                    <label>Select Team 2:</label>
+                    <select id="quickTeam2" class="team-select">
+                        <option>Loading teams...</option>
+                    </select>
+                    
+                    <div class="form-actions">
+                        <button class="btn btn-primary" onclick="startQuickPlay()">Start Match</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About -->
+        <div id="aboutScreen" class="screen">
+            <div class="header">
+                <button class="btn-back" onclick="backToMenu()">← Back</button>
+                <h2>About</h2>
+            </div>
+            <div class="content">
+                <div class="about-content">
+                    <h3>Sports Game Hub 🏆</h3>
+                    <p>A comprehensive tournament system featuring:</p>
+                    <ul>
+                        <li>1,631+ college basketball teams</li>
+                        <li>Cross-division matchups</li>
+                        <li>March Madness tournament format</li>
+                        <li>Real-time game simulation</li>
+                        <li>Realistic outcomes based on team strength</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
